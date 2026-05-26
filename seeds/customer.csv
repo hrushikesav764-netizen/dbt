@@ -1,0 +1,12 @@
+
+customer_id,customer_name,city,country,signup_date,total_orders,total_amount
+1,Rahul Sharma,Bangalore,India,2024-01-10,5,1200.50
+2,Priya Reddy,Hyderabad,India,2024-02-15,3,850.00
+3,John Smith,New York,USA,2024-03-20,7,2450.75
+4,Anjali Mehta,Mumbai,India,2024-01-25,2,450.25
+5,David Miller,Chicago,USA,2024-04-05,4,1750.00
+6,Sneha Patil,Pune,India,2024-02-28,6,2100.90
+7,Michael Lee,London,UK,2024-03-12,1,300.00
+8,Kiran Kumar,Chennai,India,2024-01-18,8,3200.40
+9,Emily Davis,Toronto,Canada,2024-04-10,5,1500.60
+10,Arjun Nair,Kochi,India,2024-05-01,9,4100.80
